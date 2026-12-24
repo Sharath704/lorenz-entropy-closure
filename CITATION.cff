@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code for: A Thermodynamically Closed Lorenz System"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Ramesh
+    given-names: Sharath
+    affiliation: "Department of Mechanical Engineering, Ramaiah Institute of Technology, Bengaluru, India"
+    orcid: "https://orcid.org/0009-0002-9803-1640"
+keywords:
+  - Lorenz system
+  - Rayleigh-Benard convection
+  - entropy generation
+  - Bejan number
+  - pressure work
